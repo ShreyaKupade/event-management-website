@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #0f0f1a;
+    color: white;
+    text-align: center;
+}
+
+/* Neon Glow Heading */
+.glow {
+    font-size: 2.5rem;
+    margin-top: 20px;
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff, 0 0 20px #00f7ff;
+}
+
+/* Countdown */
+#countdown {
+    margin: 20px;
+    font-size: 20px;
+    color: #ff00ff;
+}
+
+/* Cards */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1a1a2e;
+    border: 1px solid #00f7ff;
+    border-radius: 12px;
+    padding: 20px;
+    width: 220px;
+    box-shadow: 0 0 15px #00f7ff55;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #ff00ff;
+}
+
+/* Tabs */
+.tabs button {
+    margin: 10px;
+    padding: 10px 20px;
+    background: transparent;
+    border: 1px solid #ff00ff;
+    color: #ff00ff;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.tabs button:hover {
+    background: #ff00ff;
+    color: black;
+}
+
+.tab {
+    display: none;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Button */
+.register-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #00f7ff, #ff00ff);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+}
+
+.modal-box {
+    background: #1a1a2e;
+    margin: 12% auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    border: 1px solid #00f7ff;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+}
+
+/* Input */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+}

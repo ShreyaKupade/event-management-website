@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neon Event</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="glow">⚡ Future Tech Summit ⚡</h1>
+
+<!-- Countdown -->
+<div id="countdown"></div>
+
+<!-- Speakers -->
+<h2>🎤 Speakers</h2>
+<div id="speakers" class="container"></div>
+
+<!-- Tabs -->
+<h2>📅 Schedule</h2>
+<div class="tabs">
+    <button onclick="showTab('day1')">Day 1</button>
+    <button onclick="showTab('day2')">Day 2</button>
+</div>
+
+<div id="day1" class="tab">
+    <p>🚀 AI Revolution</p>
+</div>
+
+<div id="day2" class="tab">
+    <p>🌐 Web 3.0 Future</p>
+</div>
+
+<!-- Register -->
+<button class="register-btn" onclick="openModal()">Register Now</button>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+    <div class="modal-box">
+        <span class="close" onclick="closeModal()">✖</span>
+        <h2>Join Event</h2>
+        <input type="text" id="name" placeholder="Your Name">
+        <button onclick="saveUser()">Submit</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
